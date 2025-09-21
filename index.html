@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Result Grading System</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    label { display: block; margin-top: 10px; }
+    button { margin-top: 15px; padding: 10px 15px; cursor: pointer; }
+    .result { margin-top: 20px; padding: 10px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <h2>📘 Student Result Grading System</h2>
+
+  <form id="resultForm">
+    <label>
+      Exam Score:
+      <input type="number" id="score" placeholder="Enter score (0-100)" min="0" max="100">
+    </label>
+
+    <label>
+      Attendance (%):
+      <input type="number" id="attendance" placeholder="Enter attendance (0-100)" min="0" max="100">
+    </label>
+
+    <button type="button" onclick="calculateResult()">Check Result</button>
+  </form>
+
+  <div class="result" id="resultBox"></div>
+
+  <script src="./student.js"></script>
+   
+  </script>
+</body>
+</html>
